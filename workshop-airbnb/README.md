@@ -23,3 +23,19 @@ Montrer comment :
 
 - `starter` : `airbnb_search`
 - `solution` : `airbnb_search` + `airbnb_listing_details`
+
+## Idee de bonus
+
+Le workshop peut etre prolonge avec un deuxieme MCP connecte a `Gemini CLI` pour enrichir l'assistant voyage :
+
+- activites
+- hotels
+- vols
+
+Catalogue utile :
+
+- `https://mcpservers.org/`
+
+Point important :
+
+- ne branchez pas un MCP tiers sans verifier qui le maintient, ce qu'il expose et quels acces il demande

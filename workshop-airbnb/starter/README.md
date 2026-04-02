@@ -29,6 +29,36 @@ Si vous terminez vite, vous pouvez aussi ajouter :
 - une `resource` dynamique pour le detail d'une annonce
 - un `prompt` pour comparer plusieurs logements
 
+## Tache bonus avancee
+
+Vous pouvez aussi enrichir `Gemini CLI` avec un second MCP lie au voyage.
+
+Exemples :
+
+- activites
+- hotels
+- vols
+- agenda de voyage
+
+Catalogue :
+
+- `https://mcpservers.org/`
+
+### Vigilance securite
+
+Avant d'ajouter un MCP tiers :
+
+- lisez sa documentation
+- identifiez le depot source
+- verifiez s'il est officiel ou au moins clairement maintenu
+- regardez s'il demande des tokens, des secrets ou des droits d'ecriture
+- preferez un MCP a faible privilege et simple a auditer
+
+Pour ce workshop, le bon reflexe est :
+
+- **lecture avant installation**
+- **comprehension avant connexion**
+
 ## Installation
 
 ```bash
