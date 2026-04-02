@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" fill="none">
+  <rect width="1200" height="520" rx="28" fill="#F7F4EE"/>
+  <rect x="52" y="160" width="220" height="180" rx="22" fill="#E8EFE9" stroke="#163830" stroke-width="3"/>
+  <text x="162" y="212" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#163830" font-weight="700">Utilisateur</text>
+  <text x="162" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#35534C">pose une demande</text>
+
+  <rect x="338" y="120" width="248" height="260" rx="22" fill="#FFF8F1" stroke="#9A471A" stroke-width="3"/>
+  <text x="462" y="174" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#9A471A" font-weight="700">Gemini CLI</text>
+  <text x="462" y="214" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6E4C35">client MCP</text>
+  <text x="462" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#6E4C35">decouvre les capacites</text>
+  <text x="462" y="280" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#6E4C35">et choisit quoi appeler</text>
+
+  <rect x="652" y="80" width="256" height="340" rx="22" fill="#E8EFE9" stroke="#163830" stroke-width="3"/>
+  <text x="780" y="136" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#163830" font-weight="700">Serveur MCP</text>
+  <rect x="692" y="172" width="176" height="48" rx="12" fill="#D4E4DA"/>
+  <text x="780" y="203" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#163830">Tools</text>
+  <rect x="692" y="238" width="176" height="48" rx="12" fill="#D4E4DA"/>
+  <text x="780" y="269" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#163830">Resources</text>
+  <rect x="692" y="304" width="176" height="48" rx="12" fill="#D4E4DA"/>
+  <text x="780" y="335" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#163830">Prompts</text>
+
+  <rect x="974" y="116" width="172" height="84" rx="18" fill="#FFF8F1" stroke="#9A471A" stroke-width="3"/>
+  <text x="1060" y="150" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#9A471A" font-weight="700">Donnees</text>
+  <text x="1060" y="178" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#6E4C35">catalogue, fichiers,</text>
+  <text x="1060" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#6E4C35">API, base</text>
+
+  <rect x="974" y="248" width="172" height="84" rx="18" fill="#FFF8F1" stroke="#9A471A" stroke-width="3"/>
+  <text x="1060" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#9A471A" font-weight="700">Logique</text>
+  <text x="1060" y="310" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#6E4C35">calcul, action,</text>
+  <text x="1060" y="332" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#6E4C35">fonction metier</text>
+
+  <path d="M272 250H328" stroke="#163830" stroke-width="4" stroke-linecap="round"/>
+  <path d="M318 242L338 250L318 258" fill="#163830"/>
+
+  <path d="M586 250H642" stroke="#163830" stroke-width="4" stroke-linecap="round"/>
+  <path d="M632 242L652 250L632 258" fill="#163830"/>
+
+  <path d="M908 158H964" stroke="#163830" stroke-width="4" stroke-linecap="round"/>
+  <path d="M954 150L974 158L954 166" fill="#163830"/>
+
+  <path d="M908 290H964" stroke="#163830" stroke-width="4" stroke-linecap="round"/>
+  <path d="M954 282L974 290L954 298" fill="#163830"/>
+</svg>

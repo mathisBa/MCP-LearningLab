@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" fill="none">
+  <rect width="1200" height="540" rx="28" fill="#F7F4EE"/>
+  <text x="600" y="72" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#163830" font-weight="700">Les 3 capacites principales</text>
+
+  <rect x="64" y="124" width="320" height="324" rx="24" fill="#E8EFE9" stroke="#163830" stroke-width="3"/>
+  <text x="224" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#163830" font-weight="700">Tools</text>
+  <text x="224" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#35534C">Fonctions executables</text>
+  <text x="224" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#35534C">Calculer un total</text>
+  <text x="224" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#35534C">Appeler une API</text>
+  <text x="224" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#35534C">Creer un devis</text>
+  <text x="224" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#9A471A" font-weight="700">Je fais</text>
+
+  <rect x="440" y="124" width="320" height="324" rx="24" fill="#FFF8F1" stroke="#9A471A" stroke-width="3"/>
+  <text x="600" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#9A471A" font-weight="700">Resources</text>
+  <text x="600" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#6E4C35">Sources de donnees</text>
+  <text x="600" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6E4C35">Fiche produit</text>
+  <text x="600" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6E4C35">Tarifs</text>
+  <text x="600" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#6E4C35">Reponse d'API</text>
+  <text x="600" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#163830" font-weight="700">Je lis</text>
+
+  <rect x="816" y="124" width="320" height="324" rx="24" fill="#E8EFE9" stroke="#163830" stroke-width="3"/>
+  <text x="976" y="176" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#163830" font-weight="700">Prompts</text>
+  <text x="976" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#35534C">Modeles reutilisables</text>
+  <text x="976" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#35534C">Analyser une demande</text>
+  <text x="976" y="294" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#35534C">Rediger un message</text>
+  <text x="976" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#35534C">Standardiser un cadrage</text>
+  <text x="976" y="378" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#9A471A" font-weight="700">Je cadre</text>
+</svg>

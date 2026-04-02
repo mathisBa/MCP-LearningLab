@@ -1,0 +1,15 @@
+{
+  "name": "workshop-airbnb-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "node src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "cheerio": "^1.0.0",
+    "robots-parser": "^3.0.1",
+    "zod": "^3.25.0"
+  }
+}
