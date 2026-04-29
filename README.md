@@ -14,8 +14,7 @@ Pack pédagogique complet pour un Learning Lab de 50 minutes sur le sujet `MCP` 
 Le cours est construit pour respecter la grille :
 
 - `20 min` de cours
-- `18 min` d'activite encadree a redefinir
-- `7 min` d'évaluation
+- `35 min` d'activite encadree notée
 - `5 min` d'auto-évaluation et conclusion
 
 ## Points d'attention

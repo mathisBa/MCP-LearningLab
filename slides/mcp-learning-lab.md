@@ -63,10 +63,11 @@ style: |
 
 <span class="tag">Learning Lab</span>
 
-- `20 min` cours
-- `18 min` activite guidee
-- `7 min` evaluation
-- `5 min` auto-evaluation
+- `15 min` cours
+- `40 min` activite guidee (30 + 10 minutes de restitution)
+- `5 min` auto-evaluation (sûrement top vu que je me note)
+
+Total 60 Minutes
 
 ---
 
@@ -392,14 +393,6 @@ Il faut donc retenir deux choses :
 
 - il devient de plus en plus adopte
 - il continue a changer
-
-Exemple cite dans la documentation et l'ecosysteme :
-
-- `elicitation`
-
-Idee :
-
-- permettre au serveur de demander des informations supplementaires pendant l'interaction
 
 <div class="hero">
 Il faut donc apprendre MCP sans supposer que tout est deja stabilise.
